@@ -1,0 +1,15 @@
+pandas
+statsmodels
+numpy
+matplotlib
+yfinance
+plotly
+openpyxl
+scikit-learn
+streamlit
+pyvinecopulib
+cvxpy
+pypfopt
+scipy
+base64
+os
